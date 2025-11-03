@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ worldcup.title }}</title>
+</head>
+<body>
+    <h1>{{ worldcup.title }} (ID: {{ worldcup.id }})</h1>
+    <p>{{ worldcup.description }}</p>
+
+    <h2>사진 목록</h2>
+    <ul>
+        {% for photo in photos %}
+            <li>
+                <p>{{ photo.name }} (ID: {{ photo.id }})</p>
+                <img src="{{ photo.url }}" alt="{{ photo.name }}" width="150">
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
